@@ -1,0 +1,12 @@
+supermarket.sales.py
+CSV
+
+Date,Product,Category,Price,Quantity
+2024-01-01,Rice,Grains,60,10
+2024-01-01,Wheat,Grains,50,8
+2024-01-02,Milk,Dairy,30,15
+2024-01-02,Cheese,Dairy,120,5
+2024-01-03,Apple,Fruits,100,7
+2024-01-03,Banana,Fruits,40,12
+2024-01-04,Soap,Household,35,20
+2024-01-04,Shampoo,Household,180,6
